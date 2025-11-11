@@ -1,3 +1,11 @@
+## Requirements 
+- Blender 4.5 or higher
+- [Meddle](https://github.com/PassiveModding/Meddle) and [MeddleTools](https://github.com/PassiveModding/MeddleTools)
+- Rigify (comes with Blender, has to be enabled)
+&nbsp;
+
+&nbsp;
+
 ## Installation
 You can install Aetherblend using Blender's new Repository feature for easy updates.
 1. In Blender, go to **Edit > Preferences > Get Extensions**
