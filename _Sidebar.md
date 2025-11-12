@@ -1,7 +1,9 @@
-# Table of Contents
+## Table of Contents
 
-[[Home]]  
+***
 
-[[Installation]]
+* **[[Home]]**
 
-[[Getting Started]]
+* **[[Installation]]**
+
+* **[[Getting Started]]**
