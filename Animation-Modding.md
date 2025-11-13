@@ -60,7 +60,7 @@ Export your changes as a Penumbra mod file by selecting Export > Penumbra and th
 
 **This concludes the basic guide to animation modding using Aetherblend. There's obviously a lot more to this beyond what is covered here, but this guide only serves to teach you the basics. More advanced topics will be covered in separate tutorials down the line.**
 
-**Thank you for taking the time to read this short guide. We hope it's been helpful! Feel free to let us know what kind of things you would like to see tutorials for in our [Discord](https://discord.gg/mythmaker)** and share your creations! We look forward to seeing what you make.
+**Thank you for taking the time to read this short guide. We hope it's been helpful! Feel free to let us know what kind of things you would like to see tutorials for in our [Discord](https://discord.gg/mythmaker) and share your creations! We look forward to seeing what you make.**
 
 &nbsp;
 
