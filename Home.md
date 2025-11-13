@@ -10,3 +10,4 @@ We are currently focused on testing and bug fixing for implemented features. (As
 
 * For information on installing this add-on, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Installation)
 * For a short guide on getting started, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/How-to-AetherBlend-(Alpha))
+* For a guide to the basics of animation modding, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Animation-Modding)
