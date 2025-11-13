@@ -7,3 +7,5 @@
 * **[[Installation]]**
 
 * **[[Getting Started]]**
+
+* **[[Animation Modding]]**
