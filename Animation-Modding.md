@@ -1,6 +1,6 @@
 ## Intro to Modding Animations using Aetherblend
 
-This section of the wiki will serve to introduce you to the basic steps of modding animations. You can find a video version of this guide [here.](https://www.youtube.com/watch?v=lNv0DwsQhmk)
+This section of the wiki will serve to introduce you to the basic components of modding animations. You can find a video version of this guide [here.](https://www.youtube.com/watch?v=lNv0DwsQhmk)
 
 ### You will need the following game plug-ins:
 * [Meddle](https://github.com/PassiveModding/Meddle)
