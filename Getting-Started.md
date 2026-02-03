@@ -33,6 +33,32 @@ With your armature selected, simply select the "Generate Rig" option from the N-
 
 &nbsp; 
 
+### The N-Panel
+
+The N-panel contains important options like file export, rig generation and individual rig control options. It is divided into five separate menus:
+
+**1. Import/Export**
+
+Here you will find options to import and export your character and their pose/animation.
+
+**2. C+**
+
+This tab contains the options needed to apply any Customise+ adjustments you've made to your character.
+
+**3. Generate**
+
+The Generate tab allows you to generate a rig for your character along with template options to include IVCS or not as well as three coloursets: AetherBlend, Rigify and Autorig Pro.
+
+**4. Rig Layers**
+
+Different control layers such as the left and right arms, legs and torso can be found here.
+
+**5. Rig UI**
+
+Contained here are any optional settings that contextually appear depending on what control you have selected. They allow you to switch between IK and FK controls, among other things.
+
+
+
 
 
 
