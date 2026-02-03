@@ -2,11 +2,9 @@
 
 ***
 
-What is Aetherblend?
+What is AetherBlend?
 
-Aetherblend is a Blender plugin designed for easy animation of Final Fantasy 14 models in Blender. It's goal is to simplify the process of importing characters and applying an industry standard armature over 14's original armature, resulting in much easier animation and modding. While still early in development, the majority of vanilla bones are supported and functional already. 
-
-We are currently focused on completing core features. (As well as writing this wiki)
+AetherBlend is a plugin for Blender built to allow the animation of character models from Final Fantasy XIV. It generates an armature using custom rigging and existing rig types provided by Blender's Rigify add-on. The generation process is dynamic and thus highly compatible with most player character and humanoid non-player character armatures. AetherBlend was built with modding in mind, meaning that poses and animations created using it can easily be imported into the game using existing tools such as Brio and XAT.
 
 * For information on installing this add-on, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Installation)
 * For a short guide on getting started, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Getting-Started)
