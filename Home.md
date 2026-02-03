@@ -1,4 +1,4 @@
-### Welcome to the Aetherblend Wiki!
+### Welcome to the AetherBlend Wiki!
 
 ***
 
