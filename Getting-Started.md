@@ -1,29 +1,37 @@
 ## How to use Aetherblend
 
-This section will serve as a guide to Aetherblend's basic features and their usage. Included are both a written and a video version.
+This section will serve as a guide to AetherBlend's basic features and their usage.
 
 ### Importing your character:
 
-There are currently two methods to import your character (or non-player model) using Aetherblend. You can:
+There are currently two methods to import your character (or non-player model) using AetherBlend. You can:
 
 1. Open the N-panel and select 'Import Character', then navigate to your Meddle export and select the relevant .gltf file
 2. Navigate to File > Import > FFXIV Character (Meddle), then head to your Meddle export and select the relevant .gltf file
 
-Note: The Apply Pose Track option toggles whether any vanilla scaling from your Meddle export is applied.
+&nbsp;
 
-### Applying C+ Edits
+The import window will contain a couple of options you may want to enable or disable based on preference:
+  
+**Shaders: Import with Meddle**
 
-If you have Customisation+ and wish to reflect it's edits on your imported model, select your armature and head to the N-panel. In the Customise+ dropdown, paste your C+ string into the empty field and select 'Create REF Collection'. Once you have done that, the 'Quick Apply' option should no longer be greyed out and can be used to apply your C+ edits.
+This setting simply enables or disables using Meddle's shader setup for materials such as skin, hair and gear.
 
-Note: We recommend you disable C+ on your initial Meddle export due to limitations in Aetherblend and applying them using the built in function of the add-on.
+**Armature: Apply Pose Track**
+
+This setting controls whether or not to apply any character customisations such as height or bust. It is **not** designed to work with C+.
+
+**Bone Orientation:**
+
+This menu allows you to enable changing the primary and secondary bone axes of the armature being imported. It is automatically set to work best with AetherBlend.
+
+&nbsp;
 
 ### Generating the Rig
 
-Once your model has been imported into the scene, simply select the vanilla armature imported with your model. In the N-panel, select 'Meta'. This will generate the meta rig and allow you to select the next option, 'Control'. 'Control' generates the rigify rig, which may then be linked to the armature using the 'Link' button.
+With your armature selected, simply select the "Generate Rig" option from the N-panel. The options for a separate meta and control rig exist for debugging purposes and can be safely ignored.
 
 &nbsp; 
-
-* [Video Guide (Alpha)](https://youtu.be/XuLpzNbt0_o?si=0YmUs1QLxEprjy8U)
 
 
 
