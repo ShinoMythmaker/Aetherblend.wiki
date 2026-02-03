@@ -9,5 +9,5 @@ Aetherblend is a Blender plugin designed for easy animation of Final Fantasy 14 
 We are currently focused on completing core features. (As well as writing this wiki)
 
 * For information on installing this add-on, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Installation)
-* For a short guide on getting started, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/How-to-AetherBlend-(Alpha))
+* For a short guide on getting started, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Getting-Started)
 * For a guide to the basics of animation modding, click [here](https://github.com/ShinoMythmaker/Aetherblend/wiki/Animation-Modding)
