@@ -19,7 +19,7 @@ This setting simply enables or disables using Meddle's shader setup for material
 
 **Armature: Apply Pose Track**
 
-This setting controls whether or not to apply any character customisations such as height or bust. It is **not** designed to work with C+.
+This setting controls whether or not to apply any character customisations such as height or bust. It is **not** designed to apply your C+, it is **only** to apply your vanilla scalings if you have exported in meddle using the "Reference pose + Scale" option while your in game C+ was disabled. 
 
 **Bone Orientation:**
 
