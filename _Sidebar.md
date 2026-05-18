@@ -7,6 +7,7 @@
 * **[[Installation]]**
 
 * **[[Getting Started]]**
+* * **[[The Template System]]**
 
 * **[[Animation Modding]]**
 
