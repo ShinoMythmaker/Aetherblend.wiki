@@ -29,7 +29,8 @@ This menu allows you to enable changing the primary and secondary bone axes of t
 
 ### Generating the Rig
 
-With your armature selected, simply select the "Generate Rig" option from the N-panel. The options for a separate meta and control rig exist for debugging purposes and can be safely ignored.
+With your armature selected, simply select the "Generate Rig" option from the N-panel. The option for a separate meta exists for debugging purposes and can be safely ignored.
+The dynamic template and AetherBlend colourset will be applied.
 
 &nbsp; 
 
@@ -47,11 +48,11 @@ This tab contains the options needed to apply any Customise+ adjustments you've 
 
 **3. Generate**
 
-The Generate tab allows you to generate a rig for your character along with template options to include IVCS or not as well as three coloursets: AetherBlend, Rigify and Autorig Pro.
+The Generate tab allows you to generate a rig for your character. A dynamic and custom template are available by default as well as three coloursets: AetherBlend, Rigify and AutoRig Pro. For a more detailed explanation of the template system, go here. 
 
 **4. Rig Layers**
 
-Different control layers such as the left and right arms, legs and torso can be found here.
+Different control layers such as the left and right arms, legs and torso can be found [here.](https://github.com/ShinoMythmaker/Aetherblend/wiki/The-Template-System)
 
 **5. Rig UI**
 
