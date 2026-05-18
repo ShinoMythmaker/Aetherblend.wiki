@@ -23,7 +23,7 @@ This setting controls whether or not to apply any character customisations such 
 
 **Bone Orientation:**
 
-This menu allows you to enable changing the primary and secondary bone axes of the armature being imported. It is automatically set to work best with AetherBlend.
+This menu allows you to enable changing the primary and secondary bone axes of the armature being imported. It is automatically set to work best with AetherBlend. Change this at your own risk, it is likely to result in complete failure of rig generation.
 
 &nbsp;
 
