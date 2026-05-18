@@ -54,6 +54,7 @@ The Generate tab allows you to generate a rig for your character. A dynamic and 
 **4. Rig Layers**
 
 Different control layers such as the left and right arms, legs and torso can be found here.
+
 **5. Rig UI**
 
 Contained here are any optional settings that contextually appear depending on what control you have selected. They allow you to switch between IK and FK controls, among other things.
