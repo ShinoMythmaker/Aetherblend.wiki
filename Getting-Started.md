@@ -48,12 +48,12 @@ This tab contains the options needed to apply any Customise+ adjustments you've 
 
 **3. Generate**
 
-The Generate tab allows you to generate a rig for your character. A dynamic and custom template are available by default as well as three coloursets: AetherBlend, Rigify and AutoRig Pro. For a more detailed explanation of the template system, go here. 
+The Generate tab allows you to generate a rig for your character. A dynamic and custom template are available by default as well as three coloursets: AetherBlend, Rigify and AutoRig Pro. For a more detailed explanation of the template system, go [here.](https://github.com/ShinoMythmaker/Aetherblend/wiki/The-Template-System)
+ 
 
 **4. Rig Layers**
 
-Different control layers such as the left and right arms, legs and torso can be found [here.](https://github.com/ShinoMythmaker/Aetherblend/wiki/The-Template-System)
-
+Different control layers such as the left and right arms, legs and torso can be found here.
 **5. Rig UI**
 
 Contained here are any optional settings that contextually appear depending on what control you have selected. They allow you to switch between IK and FK controls, among other things.
