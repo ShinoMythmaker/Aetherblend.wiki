@@ -28,7 +28,7 @@ This step should be quick and straightforward. Open Meddle and select your chara
 
 Open the N-panel and navigate to Aetherblend. Select the 'Import Character' option, head to your Meddle export's file directory and select the relevant .gltf file. Since scaling is irrelevant, untick the 'Apply Pose Track' option from the import settings to the right of the file browser.
 
-Once the importing process is complete, select the base armature. In Aetherblend's N-panel, proceed through the 'Meta' -> 'Control' -> 'Link' options in the rig creation drop-down as they become available. You should now be able to animate your character in any way you want.
+Once the importing process is complete, select the base armature. In Aetherblend's N-panel, generate your rig using the indicated button. You should now be able to animate your character in any way you want.
 
 **If you want to find helpful resources on animating, a link will be provided at the bottom of this page.**
 
@@ -36,7 +36,7 @@ Once the importing process is complete, select the base armature. In Aetherblend
 
 ### Getting your Animation into the Game
 
-Once you are done with your animation and want to export, head to File > Export > FF14 Animation [.glb]. Ensure that your armature is the active object in your scene when doing this.
+Once you are done with your animation and want to export, head to File > Export > FF14 Animation [.glb] or use the provided button in the N-panel. Ensure that your armature is the active object in your scene when doing this.
 
 Head back into the game and open VFX Editor. In the 'pap' tab, select the animation you want to modify for both available fields. For example:
 * Loaded Pap: Miqote F (Idle)
